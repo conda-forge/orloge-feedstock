@@ -9,7 +9,7 @@ package:
   version: ${{ version }}
 
 source:
-  - url: https://pypi.io/packages/source/o/orloge/orloge-${{ version }}.tar.gz
+  - url: https://files.pythonhosted.org/packages/source/o/orloge/orloge-${{ version }}.tar.gz
     sha256: a4409abeadd69e5db648fc8cbc9b9b790fbd26cff5bba8a3f416e977bd9d9010
     # sdist lacks test fixtures (tests/common.py, tests/data/); see
     # https://github.com/pchtsp/orloge/pull/14 (open). Pulled from the GitHub
